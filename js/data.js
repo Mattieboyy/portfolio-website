@@ -36,7 +36,7 @@ const PROFILE = {
     "systems, circuits, and aerospace.",
   email: "hackermatthew7@gmail.com",
   phone: "(626) 219-3349",
-  location: "Murrieta, CA",
+  location: "CA",
   linkedin: "https://www.linkedin.com/in/matthew-hacker-069b092b6",
 };
 
