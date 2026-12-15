@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Matthew Hacker — Engineering Archive</title>
+  <meta name="description" content="The engineering portfolio archive of Matthew Hacker — electrical engineering projects, skills, research, and leadership." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ======= HEADER ======= -->
+  <header class="site-header">
+    <div class="brand">
+      <span class="brand-mark"></span>
+      <div class="brand-text">
+        <h1>Matthew Hacker</h1>
+        <p class="brand-sub">Engineering Archive</p>
+      </div>
+    </div>
+
+    <nav class="view-switch" role="tablist" aria-label="View">
+      <button class="view-btn active" data-view="constellation" role="tab" aria-selected="true">Constellation</button>
+      <button class="view-btn" data-view="grid" role="tab" aria-selected="false">Grid</button>
+      <button class="view-btn" data-view="about" role="tab" aria-selected="false">About</button>
+    </nav>
+
+    <div class="header-meta">
+      <span class="archive-count" id="archive-count"></span>
+    </div>
+  </header>
+
+  <!-- ======= FILTER BAR ======= -->
+  <div class="filter-bar" id="filter-bar">
+    <span class="filter-label">Explore by</span>
+    <div class="filter-chips" id="filter-chips"></div>
+    <input type="search" id="search-input" class="search-input" placeholder="Search the archive…" aria-label="Search the archive" />
+  </div>
+
+  <!-- ======= CONSTELLATION VIEW ======= -->
+  <main class="stage" id="stage-constellation">
+    <div class="canvas-viewport" id="viewport">
+      <div class="canvas-world" id="world">
+        <svg class="edges" id="edges" xmlns="http://www.w3.org/2000/svg"></svg>
+        <div class="nodes" id="nodes"></div>
+      </div>
+    </div>
+
+    <div class="canvas-hint" id="canvas-hint">drag to pan · scroll to zoom · click a card to open it</div>
+
+    <div class="zoom-controls">
+      <button id="zoom-in" aria-label="Zoom in">+</button>
+      <button id="zoom-out" aria-label="Zoom out">−</button>
+      <button id="zoom-reset" aria-label="Reset view">⌂</button>
+    </div>
+  </main>
+
+  <!-- ======= GRID VIEW ======= -->
+  <main class="stage hidden" id="stage-grid">
+    <div class="grid-wrap" id="grid-wrap"></div>
+  </main>
+
+  <!-- ======= ABOUT VIEW ======= -->
+  <main class="stage hidden" id="stage-about">
+    <div class="about-wrap">
+      <p class="about-kicker">About the archive</p>
+      <h2 class="about-name">Matthew Hacker</h2>
+      <p class="about-tagline" id="about-tagline"></p>
+      <p class="about-goal" id="about-goal"></p>
+      <p class="about-interests" id="about-interests"></p>
+      <div class="about-contact" id="about-contact"></div>
+      <div class="about-skills">
+        <h3>Technical skills</h3>
+        <div class="about-skill-tags" id="about-skill-tags"></div>
+      </div>
+      <p class="about-note">
+        This archive grows over time — each new project, role, and skill is added as a
+        node on the timeline, so the constellation itself is a picture of growth.
+      </p>
+    </div>
+  </main>
+
+  <!-- ======= TIMELINE ======= -->
+  <footer class="timeline" id="timeline">
+    <div class="timeline-bars" id="timeline-bars"></div>
+    <div class="timeline-years" id="timeline-years"></div>
+  </footer>
+
+  <!-- ======= DETAIL PANEL ======= -->
+  <div class="panel-scrim hidden" id="panel-scrim"></div>
+  <aside class="detail-panel" id="detail-panel" aria-hidden="true">
+    <button class="panel-close" id="panel-close" aria-label="Close">×</button>
+    <div class="panel-body" id="panel-body"></div>
+  </aside>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
